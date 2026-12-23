@@ -3,7 +3,7 @@ export const site = {
   url: 'https://niktheboss97.github.io',
   name: 'Nicola Antonello',
   description:
-    'Nicola Antonello, software developer and data scientist in Luxembourg. Projects and notes on what I learn building them.',
+    'Nicola Antonello, ex-data scientist at Amazon and software developer by passion. Projects and notes on what I learn building them.',
   github: 'https://github.com/NikTheBoss97',
   linkedin: 'https://www.linkedin.com/in/nicolaantonello/',
 };
