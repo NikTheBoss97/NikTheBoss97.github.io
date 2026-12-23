@@ -1,19 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import Away from '../components/Away.astro';
+import About from '../components/About.astro';
 import LedgerDemo from '../components/LedgerDemo.astro';
 import PostLink from '../components/PostLink.astro';
 import { getPosts } from '../posts';
 import { projects, site } from '../site';
 
+const attackReport =
+  'https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/';
 const posts = (await getPosts()).slice(0, 3);
 ---
 <Base>
   <section class="intro">
-    <h1><span class="mark">I build software that can prove it works,</span> and I write down what I learn on the way.</h1>
+    <h1><span class="mark">I like finding out how things work.</span></h1>
     <p>
-      I'm a software developer and data scientist in Luxembourg. Most recently I worked on LLM-agent services at
-      Amazon. You can find me on <a href={site.github}>GitHub</a> and <a href={site.linkedin}>LinkedIn</a>.
+      I enjoy engineering and science for the same reason: there is always a hard problem, an idea to test, and a better
+      answer to look for. I'm a software developer and data scientist in Luxembourg, and most recently I worked on
+      LLM-agent services at Amazon. You can find me
+      on <a href={site.github}>GitHub</a> and <a href={site.linkedin}>LinkedIn</a>.
     </p>
   </section>
 
@@ -36,15 +40,29 @@ const posts = (await getPosts()).slice(0, 3);
     ))}
   </section>
 
-  <section class="section" id="about">
-    <h2>About</h2>
+  <About>
     <p>
-      I trained as an industrial engineer in Italy, Denmark and Germany, and wrote my thesis on optimising supply
-      networks partly on a quantum computer.
+      I'm an engineer trained in Italy, Denmark and Germany. I have programmed quantum computers to optimise supply
+      chains, worked on data science and analytics at Amazon, and co-founded a non-profit, student-run engineering
+      consultancy in Denmark that grew to fund itself from its projects.
     </p>
-  </section>
+    <p>
+      I learn by building, and I follow Richard Feynman's advice to study “what interests you the most in the most
+      undisciplined, irreverent and original manner possible”.
+    </p>
+    <p>
+      Right now that means writing robust programs in Rust, which led to payments-core. It means building an agentic
+      system from scratch: regulator-graded-rag is the first step, and the full harness, multiple workflows and
+      deployment come next. And it means security. In November 2026 the average organisation
+      faced <a href={attackReport}>2,332 cyberattacks a week</a>, 16% more than a year earlier, so I'm building a delivery
+      pipeline that attacks itself to prove its defences hold.
+    </p>
+  </About>
 
-  <Away>I sail, scuba dive and train calisthenics, and I play rugby and volleyball.</Away>
+  <section class="section" id="away">
+    <h2>Away from the keyboard</h2>
+    <p>I cook, train calisthenics, sail, and read a lot, mostly about economics, finance and technology.</p>
+  </section>
 </Base>
 
 <style>

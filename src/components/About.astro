@@ -1,0 +1,18 @@
+---
+import { Image } from 'astro:assets';
+import portrait from '../assets/portrait.jpg';
+import { site } from '../site';
+---
+<section class="section" id="about">
+  <h2>About</h2>
+  <div class="row">
+    <Image src={portrait} alt={`Portrait of ${site.name}`} width={240} densities={[1, 2]} class="photo" />
+    <div class="text"><slot /></div>
+  </div>
+</section>
+
+<style>
+  .row { display: flex; flex-wrap: wrap; gap: 1.5rem 2.25rem; align-items: flex-start; }
+  .photo { flex: 0 0 240px; width: 240px; height: auto; border-radius: 10px; }
+  .text { flex: 1 1 18rem; display: grid; gap: 1.25rem; margin-top: -0.4rem; }
+</style>
