@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostLink from '../../components/PostLink.astro';
+import { getPosts } from '../../posts';
+
+const posts = await getPosts();
+---
+<Base title="Writing" description="Notes on what I learn while building things.">
+  <h1 style="margin-top: 4.5rem">Writing</h1>
+  <div class="section" style="margin-top: 2.5rem; gap: 2.5rem">
+    {posts.map((post) => <PostLink post={post} as="h2" />)}
+    {posts.length === 0 && <p>The first post is on its way.</p>}
+  </div>
+</Base>

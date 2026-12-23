@@ -1,0 +1,14 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate } from '../posts';
+
+interface Props { post: CollectionEntry<'writing'>; as?: 'h2' | 'h3' }
+const { post, as: Heading = 'h3' } = Astro.props;
+---
+<article class="post-link">
+  <Heading><a href={`/writing/${post.id}/`}>{post.data.title}</a></Heading>
+  <p>{post.data.summary}</p>
+  <p class="muted">
+    <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>{post.data.draft && ', draft'}
+  </p>
+</article>
