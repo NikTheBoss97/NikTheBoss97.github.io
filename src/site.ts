@@ -6,6 +6,7 @@ export const site = {
     'Nicola Antonello, ex-data scientist at Amazon and software developer by passion. Projects and notes on what I learn building them.',
   github: 'https://github.com/NikTheBoss97',
   linkedin: 'https://www.linkedin.com/in/nicolaantonello/',
+  discord: 'https://discord.com/users/140799504742875136',
 };
 
 export const projects = [
