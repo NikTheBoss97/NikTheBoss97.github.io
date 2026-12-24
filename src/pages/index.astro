@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import About from '../components/About.astro';
-import LedgerDemo from '../components/LedgerDemo.astro';
+import Cover from '../components/Cover.astro';
 import PostLink from '../components/PostLink.astro';
 import { getPosts } from '../posts';
 import { projects, site } from '../site';
@@ -13,6 +13,7 @@ const posts = (await getPosts()).slice(0, 3);
 <Base>
   <section class="intro">
     <h1><span class="mark">Hi, I'm Nicola. I&nbsp;love finding out how things work.</span></h1>
+    <Cover />
     <p>
       I enjoy engineering and science for the same reason: there is always a hard problem, an idea to test, and a better
       answer to look for. I'm an ex-data scientist at Amazon and a software developer by passion. At work, I built
@@ -21,8 +22,6 @@ const posts = (await getPosts()).slice(0, 3);
       or <a href={site.discord}>Discord</a>.
     </p>
   </section>
-
-  <LedgerDemo />
 
   {posts.length > 0 && (
     <section class="section" id="writing">
